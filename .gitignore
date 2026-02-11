@@ -1,0 +1,109 @@
+# =====================================
+# OS FILES
+# =====================================
+.DS_Store
+Thumbs.db
+
+# =====================================
+# PYTHON
+# =====================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+build/
+dist/
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# =====================================
+# ML / DATA FILES (optional large files)
+# =====================================
+# Uncomment if models become large
+ models/*.joblib
+ models/*.pkl
+data/
+ *.csv
+
+# ML / training artifacts
+*.npy
+
+*.joblib
+
+before_deployment/models/
+before_deployment/*_train.*
+before_deployment/*_test.*
+before_deployment/features*
+before_deployment/labels*
+
+
+# =====================================
+# LOGS
+# =====================================
+*.log
+logs/
+
+# =====================================
+# IDE / EDITORS
+# =====================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================================
+# TEST / TEMP FILES
+# =====================================
+*.tmp
+*.bak
+coverage/
+.cache/
+
+# =====================================
+# SECRETS (VERY IMPORTANT)
+# =====================================
+.env
+.env.*
+secrets/
+keys/
+*.key
+*.pem
+*.crt
+
+# =====================================
+# NODE (if you later add frontend/dashboard)
+# =====================================
+node_modules/
+package-lock.json
+npm-debug.log
+
+# =====================================
+# DOCKER
+# =====================================
+docker-compose.override.yml
+
+# =====================================
+# REPORT OUTPUTS (scanner results)
+# =====================================
+reports/
+*.json
+*.html
+*.xml
+
+# =====================================
+# MISC
+# =====================================
+*.zip
+*.tar
+*.gz
+
+owasp-benchmark-java/
+safe-java/
+
+.DS_Store
+Thumbs.db
