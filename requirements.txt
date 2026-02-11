@@ -3,3 +3,5 @@ scikit-learn
 shap
 nltk
 joblib
+tree-sitter
+tree-sitter-languages
